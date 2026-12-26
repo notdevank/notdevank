@@ -1,6 +1,6 @@
 {
   "user": "notdevank",
-  "repos": 13,
+  "repos": 14,
   "stars": 13,
   "followers": 10,
   "languages": [
@@ -13,9 +13,9 @@
       "percent": 38
     },
     {
-      "name": "JavaScript",
+      "name": "Rust",
       "percent": 12
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
